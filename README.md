@@ -84,7 +84,7 @@ Intellinews-backend/
 
 - **Backend:** Python, Flask
 - **NLP/ML:** Hugging Face Transformers (classification & summarization), FAISS (vector search)
-- **Database:** Configured via `Config/db_config.py`
+- **Database:** Configured via `Config/db_config.py` SQL server
 - **Scraping:** Custom scrapers per news source
 
 ## Getting Started
